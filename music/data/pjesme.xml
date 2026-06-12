@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pjesme>
+  <pjesma id="1">
+    <naslov>Mirrors</naslov>
+    <izvodjac>Justin Timberlake</izvodjac>
+    <album>The 20/20 Experience</album>
+    <zanr>Pop</zanr>
+    <godina>2013</godina>
+    <trajanje>484</trajanje>
+    <ocjena>9.7</ocjena>
+    <cover>images/mirrors.jpg</cover>
+    <opis>Emotivna pop pjesma o ljubavi, povezanosti i osjećaju da u drugoj osobi vidiš odraz sebe.</opis>
+  </pjesma>
+  <pjesma id="2">
+    <naslov>You're Beautiful</naslov>
+    <izvodjac>James Blunt</izvodjac>
+    <album>Back to Bedlam</album>
+    <zanr>Pop Rock</zanr>
+    <godina>2005</godina>
+    <trajanje>213</trajanje>
+    <ocjena>9.2</ocjena>
+    <cover>images/youre-beautiful.jpg</cover>
+    <opis>Prepoznatljiva balada o kratkom susretu, čežnji i osjećaju koji ostane i nakon što trenutak prođe.</opis>
+  </pjesma>
+  <pjesma id="3">
+    <naslov>Somebody to Love</naslov>
+    <izvodjac>Queen</izvodjac>
+    <album>A Day at the Races</album>
+    <zanr>Rock</zanr>
+    <godina>1976</godina>
+    <trajanje>296</trajanje>
+    <ocjena>9.8</ocjena>
+    <cover>images/somebody-to-love.jpg</cover>
+    <opis>Moćna rock pjesma s gospel utjecajem, snažnim vokalima i velikom emocijom u potrazi za ljubavlju.</opis>
+  </pjesma>
+  <pjesma id="4">
+    <naslov>Viva La Vida</naslov>
+    <izvodjac>Coldplay</izvodjac>
+    <album>Viva la Vida or Death and All His Friends</album>
+    <zanr>Alternative Rock</zanr>
+    <godina>2008</godina>
+    <trajanje>242</trajanje>
+    <ocjena>9.5</ocjena>
+    <cover>images/viva-la-vida.jpg</cover>
+    <opis>Atmosferična pjesma s orkestralnim zvukom, velikim refrenom i temom pada s moći.</opis>
+  </pjesma>
+  <pjesma id="5">
+    <naslov>Angels</naslov>
+    <izvodjac>Robbie Williams</izvodjac>
+    <album>Life thru a Lens</album>
+    <zanr>Pop Rock</zanr>
+    <godina>1997</godina>
+    <trajanje>265</trajanje>
+    <ocjena>9.4</ocjena>
+    <cover>images/angels.jpg</cover>
+    <opis>Velika pop-rock balada o zaštiti, ljubavi i osjećaju sigurnosti koji dolazi od posebne osobe.</opis>
+  </pjesma>
+  <pjesma id="6">
+    <naslov>Careless Whisper</naslov>
+    <izvodjac>George Michael</izvodjac>
+    <album>Make It Big</album>
+    <zanr>Pop</zanr>
+    <godina>1984</godina>
+    <trajanje>300</trajanje>
+    <ocjena>9.6</ocjena>
+    <cover>images/careless-whisper.jpg</cover>
+    <opis>Elegantna i nostalgična pjesma s prepoznatljivim saksofonom, temom krivnje i izgubljene ljubavi.</opis>
+  </pjesma>
+  <pjesma id="7">
+    <naslov>Don't Stop Me Now</naslov>
+    <izvodjac>Queen</izvodjac>
+    <album>Jazz</album>
+    <zanr>Rock</zanr>
+    <godina>1978</godina>
+    <trajanje>209</trajanje>
+    <ocjena>9.7</ocjena>
+    <cover>images/dont-stop-me-now.jpg</cover>
+    <opis>Brza i euforična rock pjesma puna energije, samopouzdanja i osjećaja potpune slobode.</opis>
+  </pjesma>
+  <pjesma id="8">
+    <naslov>Fix You</naslov>
+    <izvodjac>Coldplay</izvodjac>
+    <album>X&amp;Y</album>
+    <zanr>Alternative Rock</zanr>
+    <godina>2005</godina>
+    <trajanje>295</trajanje>
+    <ocjena>9.5</ocjena>
+    <cover>images/fix-you.jpg</cover>
+    <opis>Emotivna pjesma o podršci, boli i pokušaju da se nekome bude svjetlo u teškom trenutku.</opis>
+  </pjesma>
+  <pjesma id="9">
+    <naslov>1973</naslov>
+    <izvodjac>James Blunt</izvodjac>
+    <album>All the Lost Souls (Deluxe)</album>
+    <zanr>Pop</zanr>
+    <godina>2007</godina>
+    <trajanje>280</trajanje>
+    <ocjena>0</ocjena>
+    <cover>https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/0e/ed/d10eed7e-aa05-0244-9b74-ccb9fccbad0c/075678969850.jpg/600x600bb.jpg</cover>
+    <opis>Podaci su dohvaćeni putem iTunes Search API-ja.</opis>
+  </pjesma>
+  <pjesma id="10">
+    <naslov>Somewhere Only We Know</naslov>
+    <izvodjac>Keane</izvodjac>
+    <album>Somewhere Only We Know - EP</album>
+    <zanr>Pop</zanr>
+    <godina>2004</godina>
+    <trajanje>239</trajanje>
+    <ocjena>0</ocjena>
+    <cover>https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/a6/f7/89a6f7be-a0e0-2524-a13b-6b5df7b7534a/06UMGIM24399.rgb.jpg/600x600bb.jpg</cover>
+    <opis>Podaci su dohvaćeni putem iTunes Search API-ja.</opis>
+  </pjesma>
+  <pjesma id="11">
+    <naslov>Yellow</naslov>
+    <izvodjac>Coldplay</izvodjac>
+    <album>Parachutes</album>
+    <zanr>Alternative</zanr>
+    <godina>2000</godina>
+    <trajanje>269</trajanje>
+    <ocjena>0</ocjena>
+    <cover>https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/93/8c/f5938c49-964c-31d1-4b33-78b634f71fb7/190295978075.jpg/600x600bb.jpg</cover>
+    <opis>Podaci su dohvaćeni putem iTunes Search API-ja.</opis>
+  </pjesma>
+  <pjesma id="12">
+    <naslov>A Sky Full of Stars</naslov>
+    <izvodjac>Coldplay</izvodjac>
+    <album>Ghost Stories</album>
+    <zanr>Alternative</zanr>
+    <godina>2014</godina>
+    <trajanje>268</trajanje>
+    <ocjena>0</ocjena>
+    <cover>https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/60/90/ad/6090adc3-8863-861d-afcc-23c55c6fe5da/dj.vmtulfyu.jpg/600x600bb.jpg</cover>
+    <opis>Podaci su dohvaćeni putem iTunes Search API-ja.</opis>
+  </pjesma>
+  <pjesma id="13">
+    <naslov>Clocks</naslov>
+    <izvodjac>Coldplay</izvodjac>
+    <album>A Rush of Blood to the Head</album>
+    <zanr>Alternative</zanr>
+    <godina>2002</godina>
+    <trajanje>307</trajanje>
+    <ocjena>0</ocjena>
+    <cover>https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b9/b4/2a/b9b42ad1-1e25-5096-da43-497a247e69a3/190295978051.jpg/600x600bb.jpg</cover>
+    <opis>Podaci su dohvaćeni putem iTunes Search API-ja.</opis>
+  </pjesma>
+  <pjesma id="14">
+    <naslov>Fix You</naslov>
+    <izvodjac>Coldplay</izvodjac>
+    <album>X&amp;Y</album>
+    <zanr>Alternative</zanr>
+    <godina>2005</godina>
+    <trajanje>295</trajanje>
+    <ocjena>0</ocjena>
+    <cover>https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0c/82/48/0c8248a8-4a5b-d30d-8056-f32d650d2fc9/190295978068.jpg/600x600bb.jpg</cover>
+    <opis>Podaci su dohvaćeni putem iTunes Search API-ja.</opis>
+  </pjesma>
+  <pjesma id="15">
+    <naslov>Another One Bites the Dust</naslov>
+    <izvodjac>Queen</izvodjac>
+    <album>Greatest Hits I, II &amp; III: The Platinum Collection</album>
+    <zanr>Rock</zanr>
+    <godina>1980</godina>
+    <trajanje>215</trajanje>
+    <ocjena>0</ocjena>
+    <cover>https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4d/08/2a/4d082a9e-7898-1aa1-a02f-339810058d9e/14DMGIM05632.rgb.jpg/600x600bb.jpg</cover>
+    <opis>Podaci su dohvaćeni putem iTunes Search API-ja.</opis>
+  </pjesma>
+</pjesme>
